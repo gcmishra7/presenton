@@ -390,6 +390,15 @@ export default function Home() {
                     <p className="text-gray-600 text-lg">
                         Open-source AI presentation generator
                     </p>
+                    <div className="flex justify-center gap-4 mt-6">
+                        <Link
+                            href="/content-creation"
+                            className="inline-flex items-center gap-2 px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors"
+                        >
+                            <BookOpen className="w-4 h-4" />
+                            Content Creation Studio
+                        </Link>
+                    </div>
                 </div>
 
                 {/* Main Configuration Card */}
